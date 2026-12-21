@@ -1,0 +1,5 @@
+node_modules
+dist
+.claude
+shot.sh
+.DS_Store

@@ -1,0 +1,50 @@
+/** Все строки интерфейса. Для другого языка достаточно сделать файл с той же структурой. */
+export const RU = {
+  title: 'Пляжный волейбол', subtitle: 'ВОССТАНИЕ',
+  menu: { campaign: 'Кампания «Восстание»', quick: 'Быстрая игра', versus: 'Игра вдвоём', challenges: 'Испытания', wardrobe: 'Гардероб', album: 'Альбом', settings: 'Настройки', slots: 'Сохранения', continue: 'Продолжить', tap: 'Нажми, чтобы начать', demo: 'Демо: ИИ против ИИ', credits: 'Об игре' },
+  common: { back: 'Назад', ok: 'ОК', yes: 'Да', no: 'Нет', play: 'Играть', next: 'Дальше', skip: 'Пропустить', coins: 'монет', locked: 'Закрыто', buy: 'Купить', equip: 'Надеть', equipped: 'Надето', owned: 'Есть', free: 'Бесплатно', retry: 'Ещё раз', toMap: 'На карту', toMenu: 'В меню', on: 'Вкл', off: 'Выкл', auto: 'Авто', save: 'Сохранить', random: 'Случайно', done: 'Готово' },
+  hud: { set: 'Сет', serve: 'Подача', setPoint: 'СЕТБОЛ', matchPoint: 'МАТЧБОЛ', switch: 'Смена сторон', stamina: 'Силы', super: 'СУПЕР', superReady: 'СУПЕР ГОТОВ! [L]', pause: 'Пауза', wind: 'Ветер' },
+  touch: { pass: 'ПАС', hit: 'УДАР', jump: 'ПРЫЖОК', super: 'СУПЕР' },
+  quality: { perfect: 'PERFECT!', good: 'GOOD', bad: 'BAD' },
+  float: { ace: 'ЭЙС!', block: 'БЛОК!', combo: 'КОМБО', troika: 'ТРОЙКА!', phoenix: 'ФЕНИКС!', zone: 'В ЗОНЕ!', counter: 'КОНТР-СУПЕР!', out: 'АУТ', net: 'СЕТКА', touches: '4 КАСАНИЯ', finisher: 'ДОБИВАНИЕ!', stolen: 'Украли!', superReady: 'СУПЕР ГОТОВ!' },
+  point: { you: 'Очко твоё!', opp: 'Очко соперницы' },
+  supers: { fire: 'Огненный мяч', comet: 'Комета', zigzag: 'Зигзаг', tsunami: 'Цунами', double: 'Двойник', lightning: 'Молния', ice: 'Ледяной мяч', iceberg: 'Айсберг' },
+  superDesc: { fire: 'Прямой и очень быстрый удар.', comet: 'Свеча до небес и стремительное падение.', zigzag: 'Мяч виляет из стороны в сторону.', tsunami: 'Волна песка замедляет соперницу.', double: 'Два мяча, настоящий — только один.', lightning: 'Мяч зависает и бьёт разрядом.', ice: 'Замораживает, если принять неидеально.', iceberg: 'Роняет айсберг на площадку.' },
+  powerups: { jump: 'Супер-прыжок', magnet: 'Магнит', speed: 'Ускорение', fog: 'Туман сопернице', crabs: 'Крабики сопернице', double: 'Второй мяч' },
+  celebrations: { fist: 'Кулак вверх', dance: 'Танец', wink: 'Подмигивание', highfive: 'Пять воздуху', spin: 'Пируэт', flex: 'Бицепс', wave: 'Привет трибунам', heart: 'Сердечко', shimmy: 'Плечиками', moonwalk: 'Лунная походка' },
+  pause: { title: 'Пауза', resume: 'Продолжить', restart: 'Начать заново', quit: 'Выйти', controls: 'Управление' },
+  controls: {
+    solo: 'WASD / стрелки — движение\nJ — приём и пас   ·   K — удар (держи для силы)\nПробел — прыжок / блок   ·   Shift — нырок   ·   L — суперудар\nНаправление в момент удара задаёт цель атаки',
+    versus: 'Игрок 1: WASD, F — пас, G — удар, Пробел — прыжок, Shift — нырок, H — супер\nИгрок 2: стрелки, «,» — пас, «.» — удар, «/» — прыжок, M — нырок, L — супер\nИли два геймпада',
+    touch: 'Джойстик слева — движение. ПАС — приём (вне досягаемости — нырок).\nУДАР — держи для силы, свайп задаёт направление. ПРЫЖОК у сетки — блок.',
+    pad: 'Геймпад: стик — движение, A — пас, X — удар, Y — прыжок, RB — нырок, RT — супер',
+  },
+  results: { win: 'ПОБЕДА!', lose: 'Поражение', score: 'Счёт', stars: ['Победа', 'Без проигранных сетов', 'Челлендж'], reward: 'Награда', newItem: 'Новое', stats: { points: 'Очки', aces: 'Эйсы', blocks: 'Блоки', perfects: 'Perfect', spikes: 'Атаки', supers: 'Суперудары', counters: 'Контр-суперы', combo: 'Макс. комбо', errors: 'Ошибки', rally: 'Самый длинный розыгрыш' }, photo: 'Фото на память', unlockedOpp: 'теперь доступна в быстрой игре' },
+  map: { title: 'Мировой тур', stars: 'Звёзды', level: 'Уровень', boss: 'БОСС', challenge: 'Челлендж', feature: 'Особенность', fullMatch: 'Полный матч', shortMatch: 'Короткий матч', lockedHint: 'Сначала победи предыдущую соперницу' },
+  editor: { title: 'Редактор героини', name: 'Имя', tabs: ['Лицо', 'Волосы', 'Тело', 'Одежда', 'Аксессуары'], face: 'Овал лица', eyes: 'Глаза', eyeColor: 'Цвет глаз', brows: 'Брови', makeup: 'Макияж', freckles: 'Веснушки', hair: 'Причёска', hairColor: 'Цвет волос', hairTip: 'Цвет кончиков', skin: 'Кожа', height: 'Рост', build: 'Фигура', builds: { slim: 'Стройная', athletic: 'Атлетичная', muscular: 'Мускулистая', solid: 'Плотная' }, shoulders: 'Плечи', hips: 'Бёдра', legs: 'Длина ног', start: 'В путь!', namePrompt: 'Имя героини:' },
+  wardrobe: { title: 'Гардероб и магазин', slots: { top: 'Верх', bottom: 'Низ', shoes: 'Обувь', hat: 'Голова', glasses: 'Очки', bracelet: 'Браслет', tape: 'Тейпы', ball: 'Мяч', trail: 'След', super: 'Суперудар', celebration: 'Празднования' }, color: 'Цвет', setBonus: 'Сет собран: след светится!', photo: 'Фото-комната', appearance: 'Внешность', notEnough: 'Не хватает монет', pick3: 'Выбери 3 любимых', byStory: 'Награда кампании' },
+  items: {
+    top: { sportTop: 'Спортивный топ', bikiniTop: 'Топ-бикини', tankTop: 'Майка', crossTop: 'Топ с перекрестьем', onePiece: 'Слитный купальник', rashguard: 'Рашгард' },
+    bottom: { shorts: 'Шорты', bikiniBottom: 'Плавки-бикини', boyShorts: 'Короткие шорты', skirt: 'Юбка-шорты' },
+    shoes: { barefoot: 'Босиком', sneakers: 'Кроссовки для песка', socks: 'Носки для песка' },
+    hat: { none: 'Без убора', cap: 'Кепка', visor: 'Козырёк', bandana: 'Бандана', panama: 'Панама', headband: 'Повязка', flower: 'Цветок', crown: 'Корона чемпионки' },
+    glasses: { none: 'Без очков', sport: 'Спортивные', aviator: 'Авиаторы', round: 'Круглые', star: 'Звёзды' },
+    bracelet: { none: 'Без браслета', band: 'Напульсник', beads: 'Бусины', watch: 'Часы' },
+    tape: { none: 'Без тейпов', shoulder: 'Плечо', knee: 'Колено', both: 'Плечо и колено' },
+    ball: { classic: 'Классика', sunset: 'Закат', watermelon: 'Арбуз', neon: 'Неон', golden: 'Золотой мяч', penguin: 'Пингвин', globe: 'Глобус' },
+    trail: { sand: 'Песок', sparks: 'Искры', flowers: 'Цветы', stars: 'Звёзды', ice: 'Льдинки' },
+  },
+  photo: { title: 'Фото-комната', pose: 'Поза', bg: 'Фон', mood: 'Эмоция', save: 'Сохранить PNG', saved: 'Сохранено!' },
+  album: { title: 'Альбом', empty: 'Пока пусто. Победи соперницу — и сделайте фото на память!' },
+  settings: { title: 'Настройки', music: 'Музыка', sfx: 'Звуки', vibration: 'Вибрация', length: 'Длина матча', lengths: { full: 'Полный', short: 'Короткий', blitz: 'Блиц' }, powerups: 'Бонусы на песке', quality: 'Качество эффектов', qualities: { low: 'Низкое', medium: 'Среднее', high: 'Высокое' }, difficulty: 'Сложность', difficulties: { easy: 'Лёгкая', normal: 'Нормальная', hard: 'Сложная' }, marker: 'Маркер приземления', touch: 'Тач-кнопки', commentary: 'Комментатор', controls: 'Управление', fullscreen: 'Полный экран' },
+  slots: { title: 'Сохранения', slot: 'Слот', empty: 'Пусто — новая игра', load: 'Играть', del: 'Удалить', exp: 'Экспорт', imp: 'Импорт', confirmDel: 'Удалить сохранение?', imported: 'Сейв загружен', badFile: 'Файл не подходит', stars: 'звёзд' },
+  quick: { title: 'Быстрая игра', opponent: 'Соперница', location: 'Локация', difficulty: 'Сложность', length: 'Матч', lockedOpp: 'Победи её в кампании', versusTitle: 'Игра вдвоём', p1: 'Играть за', p2: 'Игрок 2' },
+  challenges: { title: 'Испытания', best: 'Рекорд', reward: 'Награда', done: 'Испытание пройдено!', fail: 'Не вышло. Ещё разок?', goal: 'Цель' },
+  story: { hero: 'Мира', narrator: '', boss: 'Пингвильгельмина I', general1: 'Генерал Клювс', general2: 'Генерал Плюх', commentator: 'Комментатор', spy: 'Шпион', propagandist: 'Кряк Кряксон', gift: 'Подарок' },
+  install: 'Установить игру',
+  credits: 'Пляжный волейбол: Восстание\n\nВся графика, анимации, звуки и музыка сгенерированы процедурно в коде.\nДвижок: Phaser 3 (MIT). Сборка: Vite, TypeScript.\nПодробности — в CREDITS.md',
+};
+export type Strings = typeof RU;
+export let T: Strings = RU;
+export function setLocale(s: Strings) { T = s; }
+export function fmt(s: string, vars: Record<string, string | number>): string { return s.replace(/\{(\w+)\}/g, (_, k) => String(vars[k] ?? `{${k}}`)); }

@@ -1,0 +1,22 @@
+{
+  "name": "volley-uprising",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Пляжный волейбол: Восстание — изометрическая аркада 1 на 1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
